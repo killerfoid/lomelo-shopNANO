@@ -46,7 +46,7 @@ let sbpData = {};
 let uploadedFile = null;
 
 // URL API сервера
-const API_URL = 'https://lomelobot.loca.lt';
+const API_URL = 'https://tall-mouse-96.loca.lt';
 
 console.log('TG WebApp object:', tg);
 console.log('Window.Telegram:', window.Telegram);
